@@ -1,14 +1,12 @@
 spring:
-  datasource:
-    url: jdbc:postgresql://localhost:5432/restaurant_db
-    username: restaurant_app
-    password: restoran1955
   jpa:
     hibernate:
       ddl-auto: validate
     open-in-view: false
   flyway:
     enabled: true
+  profiles:
+    active: dev
+
 server:
   port: 8080
-
